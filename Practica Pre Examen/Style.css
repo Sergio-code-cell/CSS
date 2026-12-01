@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100%;
+}
+
+#cabecera {
+    background-color: blue;
+    height: 80px;
+    display: flex;
+}
+
+#contenido {
+    background-color: yellow;
+    display: flex;
+    height: 500px;
+}
+
+#principal {
+    background-color: blueviolet;
+    display: flex;
+    width: 30%;
+}
+
+#menu {
+    background-color: chocolate;
+    display: flex;
+    width: 70%;
+}
+
+#pie {
+    background-color: green;
+    display: flex;
+    height: 40px;
+}
