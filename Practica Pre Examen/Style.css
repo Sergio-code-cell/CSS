@@ -3,89 +3,117 @@
     padding: 0;
 }
 
-body {
-    min-height: 100%;
+html {
+    height: 100%;
 }
-
-#cabecera {
-    background-color: blue;
-    
-    display: flex;
-    justify-content: space-between;
+#header {
+    width: 100%;
+    height: 115px;
+    background-color: rgb(38, 59, 85);
 }
-#cabecera h1 {
-    padding-top: 30px;
-    padding-bottom: 10px;
-    padding-right: 40px;
-    font-size: 35px;
-    font-family: 'Trebuchet MS';
-    align-items: center;
-
+.fotocabecera {
+    height: 115px;
+    align-items: right;
+    width: 400px;
+    margin-left: 800px;
+    float: right;
 }
-#cabecera img {
-    width: 130px;
-    height: 75px;
-    padding-top: 20px;
-    padding-bottom: 20px;
-}
-
-#contenido {
-    background-color: yellow;
-    display: flex;
-    height: 500px;
-}
-
-#principal {
-    background-color: blueviolet;
-    display: flex;
-    width: 70%;
+.html {
+    float: left;
+    height: 115px;
+    width: 75px;
+    margin-left: 15px;
 }
 
 #menu {
-    background-color: chocolate;
-    display: flex;
-    width: 30%;
+    width: relative;
+    height: 30px;
+    background-color: rgb(85, 194, 181);
+    padding-top: 15px;
+    padding-left: 25px;
 }
-#menu p {
-    padding-bottom: 20px;
-    padding-left: 20px;
-    padding-top: 20px;
-    padding-right: 20px;
-    font-size: 15px;
-    font-family: Impact;
-    display: flex;
-}
-
-.menuvertical {
-    list-style: none;
-    width: 218px;
-    height: 500px;
-    margin-left: 25px;
-    border: 1px solid rgb(128, 128, 128);
-    background-color: rgb(255, 255, 255);
-}
-
-.menuvertical a {
-    float: left;
-    width: 208px;
+#menu a {
+    border: solid 2px black;
     padding: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 10px;
     text-decoration: none;
-    font-size: 12px;
-    color: grey;
-    background-color: white;
+    color: black;
+}
+#menu a:hover {background-color: white;}
+#menu a:active {background-color: grey; color: white;}
+
+#lateral {
+    width: 200px;
+    height: 753px;
+    background-color: rgb(83, 126, 112);
+    float: left;
+}
+.titulolateral {
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    padding-left: 6px;
+    padding-top: 10px;
+    padding-right: 6px;
+    padding-bottom: 10px;
+
+}
+#lateral ul {
+    margin: 15px 5px;
+    padding: 12px 12px 12px 30px;
+    list-style-type: square;
+    border: 3px solid #172b3a;
+    background-image: url("img/textura.webp");
 }
 
-.menuvertical a:hover {background-color: rgb(233, 222, 161);}                  
-.menuvertical a:active {background-color: rgb(117, 117, 117);}   
-.menuvertical a:visited {background-color: rgb(90, 117, 169);} 
+#lateral ul a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    line-height: 2;
+}
 
+#lateral ul a:hover {
+    color: #00ffff;
+}
 
+.iconos {
+    margin-top: 25px;
+    text-align: center;
+}
 
+.iconos img {
+    width: 38px;
+    height: 38px;
+    margin: 5px;
+}
 
-
-
-#pie {
-    background-color: green;
-    display: flex;
-    height: 40px;
+#centro {
+    margin-left: 200px;
+    height: 753px;
+    width: relative;
+    background-color: rgb(6, 48, 34);
+}
+.imagenprincipal {
+    width: 700px;
+    height: 400px;
+    margin-left: 20px;
+    margin-top: 30px;
+    border: solid 3px white;
+    float: left;
+}
+.tituloprincipal {
+    color: white;
+    font-weight: bold;
+    font-size: 19px;
+    padding-top: 70px;
+    padding-left: 760px;
+    padding-bottom: 30px;
+}
+.textoprincipal {
+    color: white;
+    padding-top: 90px;
+    font-size: 15px;
+    padding-left: 760px;
 }
